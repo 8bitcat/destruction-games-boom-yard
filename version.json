@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "title": "New look, 55 levels, weekly league and replays",
-  "zip": "app-paket/boomyard-1.0.1.zip",
-  "sha256": "3374d80a0356690d16df5e93fe28fb7c5a549caebb379a867a0d62cdc41a974b"
+  "version": "1.0.2",
+  "title": "A new loading screen with Hilde and her digger shows how far the game has loaded",
+  "zip": "app-paket/boomyard-1.0.2.zip",
+  "sha256": "f5b3d1bb1db050cd0bca8dc2a257b7d39cdbb9c5b98c7404bc23bd71343b7b1c"
 }
